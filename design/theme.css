@@ -1,0 +1,120 @@
+/* Modern Native Theme CSS */
+
+/* Import Google Fonts - Montserrat for everything */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+  /* 
+   * Color Palette - Modern & Native
+   */
+  
+  /* Primary - Arcilla Mendocina (Sophisticated Terracotta) */
+  --color-primary: #B05D4B;
+  --color-primary-hover: #9A4D3D;
+  --color-primary-subtle: #FDF3F1; /* Very light tint for backgrounds */
+
+  /* Secondary - Bosque Andino (Deep Forest Green) */
+  --color-secondary: #2C3E36;
+  --color-secondary-light: #4A6157;
+
+  /* Neutrals - Tech Cleanliness */
+  --color-background: #FFFFFF;    /* Pure White */
+  --color-background-alt: #F7F7F7; /* Chalk / Off-white for sections */
+  --color-surface: #FFFFFF;
+  --color-border: #E5E5E5;        /* Subtle borders */
+  
+  /* Text Colors */
+  --color-text-main: #1A1A1A;     /* Charcoal - High Contrast */
+  --color-text-secondary: #666666; /* Medium Grey */
+  --color-text-light: #FFFFFF;    /* For dark backgrounds */
+
+  /* Semantic Colors */
+  --color-success: #2C3E36;       /* Using the deep green for success too, keeps it classy */
+  --color-error: #D32F2F;
+  --color-warning: #FFA000;
+
+  /* 
+   * Typography - Unified Geometric Sans
+   */
+  --font-family: 'Montserrat', sans-serif;
+
+  /* Font Weights */
+  --font-light: 300;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 600;
+
+  /* Line Heights */
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+  --leading-loose: 1.8;
+
+  /* Spacing System (Base 4px -> 8px grid) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+
+  /* UI Properties */
+  --radius-sm: 4px;
+  --radius-md: 8px; /* Slightly rounded, modern standard */
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  
+  /* Shadows - Neutral Black (No Tint) */
+  --shadow-subtle: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-card: 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 10px 25px rgba(0,0,0,0.08);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Global Reset & Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text-main);
+  background-color: var(--color-background);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased; /* Crisp text for Mac/iOS */
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text-main);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em; /* Tighter tracking for headings */
+  margin-top: 0;
+}
+
+p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+a {
+  color: var(--color-text-main);
+  text-decoration: none;
+  font-weight: var(--font-medium);
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+button {
+  font-family: var(--font-family);
+  cursor: pointer;
+}

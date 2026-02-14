@@ -1,11 +1,11 @@
 
-1. Temática del Sitio
+### 1. Temática del Sitio
 El sitio es un e-commerce dedicado a la venta minorista y mayorista de frutos secos (nueces, almendras), arándanos y otros productos regionales premium. El proyecto busca digitalizar un negocio familiar, eliminando intermediarios para llevar productos frescos directamente desde los productores en Mendoza a la mesa de consumidores en todo el país.
 
-2. Público Objetivo
+### 2. Público Objetivo
 Nuestro público abarca dos segmentos: por un lado, consumidores finales orientados a la alimentación saludable, el fitness y el bienestar (B2C); por otro lado, pequeños emprendedores gastronómicos, dietéticas y panaderías que buscan comprar insumos frescos y de calidad en cantidad (B2B).
 
-3. Descripción Personal
+### 3. Descripción Personal
 Soy un desarrollador Full Stack con un fuerte perfil emprendedor, fundador de la agencia tecnológica CreativePix. Este proyecto nace de la sinergia entre mi pasión por el código y el objetivo de potenciar un negocio familiar. Mi meta es aplicar las mejores prácticas de desarrollo web para crear plataformas escalables que generen un impacto real en las ventas y en la economía local.
 
 ### 4. Sitios de Referencia

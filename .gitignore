@@ -1,0 +1,82 @@
+# Dependencias (Node/JS)
+node_modules/
+*.tgz
+
+# Artefactos de build (frontend y SSR)
+dist/
+build/
+vite-dist/
+out/
+.next/
+
+# Directorios temporales
+.tmp/
+tmp/
+
+# Logs y diagnósticos
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Procesos y locks
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+
+# Cobertura y pruebas
+coverage/
+.nyc_output/
+.jest/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+.playwright/
+.playwright-cache/
+
+# Cachés de herramientas
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+.sass-cache/
+.babel-cache/
+.eslintcache
+.stylelintcache
+
+# Hosting / Servidores (deploy)
+.vercel/
+.netlify/
+
+# Gestores de paquetes (Yarn/PNPM/NPM)
+.pnp.*
+.yarn/cache/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.yarn/unplugged/
+.yarn/benchmarks/
+.yarn/sdks/
+.npm/
+
+# Sistemas operativos e IDEs
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.idea/
+.vscode/
+.qodo/
+*.sublime-project
+*.sublime-workspace
+.node_repl_history
+
+# Variables de entorno / secretos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
